@@ -134,4 +134,7 @@ fn exported_tree_hash_after_removing_the_only_other_member() {
         Default::default(),
     )
     .expect("the group's tree hash should include the blank leaf");
+fn welcome_reuses_slot_one_after_removing_from_a_four_member_tree() {
+    // This gap exercises leftmost() on a subtree that begins at leaf zero.
+    check_join_after_removals(4, &[1], 1);
 }
